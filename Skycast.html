@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SkyCast - Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>SkyCast ☁️</h1>
+
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button onclick="getWeather()">Get Forecast</button>
+
+        <div id="weatherCard" class="card hidden">
+            <h2 id="cityName"></h2>
+            <p id="weatherDetail"></p>
+            <h3 id="temperature"></h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
